@@ -8,4 +8,4 @@ for n in os.listdir('/input'):
         for x in map(int, next(f).split()):
             i = bisect.bisect(d, x - 1)
             d[i:i + 1] = [x]
-        print(len(d), file=open(f'/output/{n[:-2]}out', 'a'))
+        print(len(d), file=open('/output/' + n[:-2] + 'out', 'a'))
